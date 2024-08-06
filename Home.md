@@ -1,5 +1,20 @@
 Welcome to the tryrocket-cloud wiki!
 
+## MikroTik as DNS Server
+
+```sh
+# kube-system/coredns
+[ERROR] plugin/errors: 2 www.youtube.com. A: dns: overflow unpacking uint32
+```
+
+DNS server returned a bigger DNS UDP payload than RFC allows. And CoreDNS didn't really like it. 
+
+More information: https://maciej.lasyk.info/2022/Apr/12/coredns-problems-with-mikrotik-router/
+
+```sh
+/ip dns set max-udp-packet-size=512
+```
+
 ## Database
 
 ```sql
