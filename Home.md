@@ -1,5 +1,15 @@
 Welcome to the tryrocket-cloud wiki!
 
+## TrueNAS
+
+```bash
+# check status
+curl -X 'GET' \
+                    'http://truenas.tryrocket.cloud/api/v2.0/system/ready' \
+                    -H 'accept: application/json' \
+                    -H 'Authorization: Bearer <api-key>'
+```
+
 ## Network
 
 ```sh
