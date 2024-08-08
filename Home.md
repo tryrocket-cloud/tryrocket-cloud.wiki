@@ -1,5 +1,12 @@
 Welcome to the tryrocket-cloud wiki!
 
+## Network
+
+```sh
+# traffic scan
+sudo tcpdump -i en0 udp port 53
+```
+
 ## MikroTik as DNS Server
 
 ```sh
