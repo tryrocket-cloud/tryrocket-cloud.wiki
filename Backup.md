@@ -2,6 +2,8 @@
 
 Introduction
 
+https://docs.hetzner.com/de/robot/storage-box
+
 ## Setup
 
 1. Create backup folder on StorageBox under `tryrocket.cloud/<your-app-name>` with root account
