@@ -19,7 +19,7 @@ Introduction
     ssh-copy-id -p 23 -s uXXXXXX-sub1@uXXXXXX.your-storagebox.de
     ```
 
-4. Add host to ssh config
+4. Add storagebox to `.ssh/config`
 
     ```sh
     Host storagebox
