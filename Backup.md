@@ -23,10 +23,10 @@ Introduction
 
     ```sh
     Host storagebox
-	User uXXXXXX-sub1
-	HostName uXXXXXX.your-storagebox.de
-	IdentityFile ~/.ssh/id_ed25519
-	Port 23
+        User uXXXXXX-sub1
+        HostName uXXXXXX.your-storagebox.de
+        IdentityFile ~/.ssh/id_ed25519
+        Port 23
     ```
 
 5. Test conncection
