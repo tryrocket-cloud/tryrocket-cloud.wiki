@@ -37,6 +37,12 @@ https://docs.hetzner.com/de/robot/storage-box
     ssh storagebox
     ```
 
+6. Create restic repository
+
+    ```sh
+    restic -r sftp:storagebox:/home/backup init
+    ```
+ 
 ssh-keygen -t ed25519 -f ./vaultwarde.ssh
 
 scp -P 23 ~/Desktop/backup-tryrocket.cloud/authorized_keys u371742@u371742.your-storagebox.de:/home/tryrocket.cloud/vaultwarden/.ssh/authorized_keys
