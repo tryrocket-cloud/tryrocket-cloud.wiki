@@ -48,3 +48,9 @@ ssh-keygen -t ed25519 -f ./vaultwarde.ssh
 ```sh
 scp -P 23 authorized_keys uXXXXXX@uXXXXXX.your-storagebox.de:/home/<path to subaccount home directory>/.ssh/authorized_keys
 ```
+
+7. Test ssh key
+
+    ```sh
+    ssh -p23 uXXXXX-subX@uXXXXXX.your-storagebox.de -i ssh-privatekey
+    ```
