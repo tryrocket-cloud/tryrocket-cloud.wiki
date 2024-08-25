@@ -54,3 +54,9 @@ scp -P 23 authorized_keys uXXXXXX@uXXXXXX.your-storagebox.de:/home/<path to suba
     ```sh
     ssh -p23 uXXXXX-subX@uXXXXXX.your-storagebox.de -i ssh-privatekey
     ```
+
+8. List all snapshots
+
+    ```sh
+    restic -r sftp:storagebox:/home/backup snapshots
+    ```
