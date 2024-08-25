@@ -60,3 +60,9 @@ scp -P 23 authorized_keys uXXXXXX@uXXXXXX.your-storagebox.de:/home/<path to suba
     ```sh
     restic -r sftp:storagebox:/home/backup snapshots
     ```
+
+9. Repository size
+
+    ```sh
+    restic -r sftp:storagebox:/home/backup stats --mode raw-data
+    restic -r sftp:storagebox:/home/backup stats --mode restore-size
