@@ -1,4 +1,4 @@
-TLDR;
+#TLDR;
 
 Strategy: 3-2-1
 
@@ -13,13 +13,14 @@ Locations:
 - Hetzner StorageBox (off-site)
 - TrueNas (on-site)
 
-Software:
+Backup Software:
 
 - restic
 - BorgBackup
+- Kopia
 
 
-### Hetzner StorageBox
+## Hetzner StorageBox
 
 
 
