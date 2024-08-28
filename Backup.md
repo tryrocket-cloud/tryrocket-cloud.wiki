@@ -1,10 +1,22 @@
 ## TLDR;
 
-Retention Periods:
+Strategy: 3-2-1
 
-- Short-Term Retention
-- Medium-Term Retention
-- Long-Term Retention
+Retention:
+
+- Short-Term Retention: 30 days
+- Medium-Term Retention: 3 months
+- Long-Term Retention: 1 year
+
+Locations:
+
+- Hetzner StorageBox (off-site)
+- TrueNas (on-site)
+
+Software:
+
+- restic
+- BorgBackup
 
 
 ### Hetzner StorageBox
