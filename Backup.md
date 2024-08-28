@@ -1,5 +1,3 @@
-# Hetzner StorageBox
-
 ## TLDR;
 
 Retention Periods:
@@ -7,6 +5,11 @@ Retention Periods:
 - Short-Term Retention
 - Medium-Term Retention
 - Long-Term Retention
+
+
+### Hetzner StorageBox
+
+
 
 Introduction
 
