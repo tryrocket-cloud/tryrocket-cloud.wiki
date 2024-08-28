@@ -1,19 +1,19 @@
 # TLDR;
 
-Strategy: 3-2-1
+**Strategy**: 3-2-1
 
-Retention:
+**Retention**:
 
 - Short-Term Retention: 30 days
 - Medium-Term Retention: 3 months
 - Long-Term Retention: 1 year
 
-Locations:
+**Locations**:
 
 - Hetzner StorageBox (off-site)
 - TrueNas (on-site)
 
-Backup Software:
+**Backup Software**:
 
 - restic
 - BorgBackup
