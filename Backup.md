@@ -1,5 +1,13 @@
 # Hetzner StorageBox
 
+## TLDR;
+
+Retention Periods:
+
+- Short-Term Retention
+- Medium-Term Retention
+- Long-Term Retention
+
 Introduction
 
 https://docs.hetzner.com/de/robot/storage-box
