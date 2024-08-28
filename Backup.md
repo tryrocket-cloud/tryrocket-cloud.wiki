@@ -1,4 +1,4 @@
-#TLDR;
+# TLDR;
 
 Strategy: 3-2-1
 
