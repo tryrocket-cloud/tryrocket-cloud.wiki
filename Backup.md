@@ -20,6 +20,19 @@
 - Kopia
 
 
+## Chekc this
+
+- Hetzner StorageBox (sftp, daily)
+  - data
+  - database
+- TrueNas (sftp, daily)
+  - data
+  - database
+- Longhorn
+  - snapshots (on demand)
+  - backups (daily)
+
+
 ## Hetzner StorageBox
 
 
