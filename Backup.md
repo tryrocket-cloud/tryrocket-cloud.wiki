@@ -1,3 +1,14 @@
+## Table of Contents
+
+- [Introduction](#introduction)
+- [Getting Started](#getting-started)
+- [Installation](#installation)
+- [Usage](#usage)
+  - [Basic Usage](#basic-usage)
+  - [Advanced Usage](#advanced-usage)
+- [Contributing](#contributing)
+- [License](#license)
+
 | Storage | Column 2 | Column 3 |
 |----------|----------|----------|
 | [Hetzner Storage Box](https://www.hetzner.com/storage/storage-box/)     | Data 1   | Data 2   |
