@@ -138,3 +138,10 @@ scp -P 23 authorized_keys uXXXXXX@uXXXXXX.your-storagebox.de:/home/<path to suba
     ```sh
     restic -r sftp:storagebox:/home/backup stats --mode raw-data
     restic -r sftp:storagebox:/home/backup stats --mode restore-size
+
+## Possible Storage
+
+- https://www.ionos.de/office-loesungen/hidrive-cloud-speicher?ac=OM.PU.PU263K415346T7073a
+- https://www.hetzner.com/de/storage/storage-box/
+- https://cloud.ionos.de/storage/object-storage#calculator
+- https://www.gmx.net/mail/vergleich/
