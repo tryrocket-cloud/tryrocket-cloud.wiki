@@ -1,4 +1,19 @@
+|a|b|
+|—-|—-|
+|test|test|
+
+
+# Backup Policy
+
+…
+
 # How to setup backup
+
+## Hetzner Storagebox
+
+…
+
+## Ionos Object Storage
 
 …
 
@@ -25,7 +40,6 @@
 
 - restic
 - BorgBackup
-- Kopia
 
 
 ## Chekc this
