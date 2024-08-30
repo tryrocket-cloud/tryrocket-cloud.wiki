@@ -1,3 +1,11 @@
+# How to setup backup
+
+…
+
+# How to restore backup
+
+…
+
 # TLDR;
 
 **Strategy**: 3-2-1
