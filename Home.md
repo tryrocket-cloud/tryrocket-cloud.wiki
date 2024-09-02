@@ -1,5 +1,12 @@
 Welcome to the tryrocket-cloud wiki!
 
+## Naming
+
+*<company>-<product>-<product-type>-<region>-<protocol>-<env>-<backup-tool>*
+
+- hetzner-storagebox-bx11-fsn1-sftp-restic
+- ionos-objectstorage-eu-central-1-s3-restic
+
 ## TrueNAS
 
 ```bash
