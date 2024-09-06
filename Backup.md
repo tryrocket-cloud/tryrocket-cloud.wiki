@@ -16,7 +16,8 @@ timeline
     00#58;00 : TrueNAS up
          : Longhorn Volume snapshot
     00#58;15 : Longhorn Volume backup
-    00#58;30 : Vaultwarden backup (raw-data)
+         : restic Vaultwarden backup (raw-data)
+    00#58;30 :
     01#58;00 :  
     01#58;15 :  
     01#58;30 :  
