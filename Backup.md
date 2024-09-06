@@ -9,6 +9,20 @@
 - [Contributing](#contributing)
 - [License](#license)
 
+```mermaid
+%%{init: { 'theme': 'neutral' } }%%
+timeline
+    title Snapshot & Backup timeline
+    00#58;00 : TrueNAS up
+         : Longhorn Volume snapshot
+    00#58;15 : Longhorn Volume backup
+    00#58;30 : Vaultwarden backup (raw-data)
+    01#58;00 :  
+    01#58;15 :  
+    01#58;30 :  
+    02#58;00 : TrueNAS down
+```
+
 | Storage | Column 2 | Column 3 |
 |----------|----------|----------|
 | [Hetzner Storage Box](https://www.hetzner.com/storage/storage-box/)     | Data 1   | Data 2   |
