@@ -10,22 +10,30 @@
 - [License](#license)
 
 ```mermaid
-%%{init: { 'theme': 'neutral' } }%%
-timeline
-    title Snapshot & Backup timeline
-    00#58;00 : TrueNAS up
-         : Longhorn Volume snapshot
-    00#58;15 : Longhorn Volume backup
-         : restic Vaultwarden backup (raw-data)
-    00#58;30 :
-    01#58;00 : Scrub Tasks
-    01#58;15 :  
-    01#58;30 :  
-    02#58;00 :  
-    02#58;15 :  
-    02#58;30 :  
-    02#58;45 :  
-    03#58;00 : TrueNAS down
+gantt
+    title Snapshot & Backup
+    dateFormat  HH:mm
+    axisFormat  %H:%M
+
+    section Machines
+    Truenas                         :   active, 00:00, 3h
+
+    section ZFS
+    Scub                            :   01:00, 1h
+
+    section Longhorn Snapshots
+    vaultwarden-data                :   00:00, 15m
+    vaultwarden-postgres            :   00:00, 15m
+    
+    section Longhorn Backups
+    vaultwarden-data                :   00:15, 15m 
+    vaultwarden-postgres            :   00:15, 15m
+
+    section restic
+    vaultwarden-ionos1              :   00:30, 15m
+    vaultwarden-ionos2              :   00:30, 15m
+    vaultwarden-hetzner             :   00:30, 15m
+    vaultwarden-tryrocketcloud      :   00:30, 15m
 ```
 
 | Storage | Column 2 | Column 3 |
