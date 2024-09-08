@@ -18,10 +18,14 @@ timeline
     00#58;15 : Longhorn Volume backup
          : restic Vaultwarden backup (raw-data)
     00#58;30 :
-    01#58;00 :  
+    01#58;00 : Scrub Tasks
     01#58;15 :  
     01#58;30 :  
-    02#58;00 : TrueNAS down
+    02#58;00 :  
+    02#58;15 :  
+    02#58;30 :  
+    02#58;45 :  
+    03#58;00 : TrueNAS down
 ```
 
 | Storage | Column 2 | Column 3 |
