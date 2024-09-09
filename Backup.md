@@ -17,6 +17,7 @@ gantt
 
     section Machines
     Truenas                         :   active, 00:00, 3h
+    ArgoCD SyncWindow deny          :   active, 00:00, 6h
 
     section ZFS
     Scub                            :   01:00, 1h
