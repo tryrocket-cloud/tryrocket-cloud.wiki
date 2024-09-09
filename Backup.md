@@ -16,7 +16,7 @@ gantt
     axisFormat  %H:%M
 
     section Machines
-    Truenas                         :   active, 00:00, 3h
+    Truenas (h610i)                 :   active, 00:00, 3h
     ArgoCD SyncWindow deny          :   active, 00:00, 6h
 
     section ZFS
