@@ -23,12 +23,10 @@ gantt
     Scub                            :   01:00, 1h
 
     section Longhorn Snapshots
-    vaultwarden-data                :   00:00, 15m
-    vaultwarden-postgres            :   00:00, 15m
+    vaultwarden-data                :   00:10, 15m
     
     section Longhorn Backups
-    vaultwarden-data                :   00:15, 15m 
-    vaultwarden-postgres            :   00:15, 15m
+    vaultwarden-data                :   00:20, 15m
 
     section restic
     vaultwarden-ionos1              :   00:30, 15m
