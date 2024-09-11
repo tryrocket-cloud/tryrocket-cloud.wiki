@@ -34,11 +34,11 @@ gantt
     vaultwarden-ionos1              :   00:30, 15m
     vaultwarden-ionos2              :   00:30, 15m
     vaultwarden-hetzner             :   00:30, 15m
-    vaultwarden-tryrocketcloud      :   00:30, 15m
+    vaultwarden-tryrocketcloud (weekly)   :   00:30, 15m
     davis-ionos1                    :   00:30, 15m
     davis-ionos2                    :   00:30, 15m
     davis-hetzner                   :   00:30, 15m
-    davis-tryrocketcloud            :   00:30, 15m
+    davis-tryrocketcloud (weekly)           :   00:30, 15m
 ```
 
 | Storage | Column 2 | Column 3 |
