@@ -122,7 +122,7 @@ https://docs.hetzner.com/de/robot/storage-box
 3. Add ssh key to subaccount
 
     ```sh
-    ssh-copy-id -p 23 -s uXXXXXX-sub1@uXXXXXX.your-storagebox.de
+    ssh-copy-id -i /path/to/your/public_key.pub -p 23 -s uXXXXXX-sub1@uXXXXXX.your-storagebox.de
     ```
 
 4. Add storagebox to `.ssh/config`
