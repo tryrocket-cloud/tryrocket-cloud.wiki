@@ -25,7 +25,7 @@
     -H 'Content-Type: application/json' \
     -d '{"name":"hello"}' | jq
 
-## Create volume from snapshot
+## Create volume from backup
 
     curl -X POST 'https://longhorn.tryrocket.cloud/v1/volumes' \
     -H 'Accept: application/json' \
