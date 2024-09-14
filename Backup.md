@@ -177,3 +177,16 @@ scp -P 23 authorized_keys uXXXXXX@uXXXXXX.your-storagebox.de:/home/<path to suba
 - https://www.hetzner.com/de/storage/storage-box/
 - https://cloud.ionos.de/storage/object-storage#calculator
 - https://www.gmx.net/mail/vergleich/
+
+
+# Kopia
+
+Connect to repository
+
+kopia repository connect s3 \
+                     --endpoint assasc \
+                     --bucket ascasc \
+                     --prefix kopia/vaultwarden/ \
+                     --region ascascasc \
+                     --access-key ... \
+                     --secret-access-key ...
