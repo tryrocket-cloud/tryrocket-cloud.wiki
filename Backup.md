@@ -8,6 +8,8 @@
   - [Advanced Usage](#advanced-usage)
 - [Contributing](#contributing)
 - [License](#license)
+- [Kopia](#kopia)
+- [Restic](#restic)
 
 ```mermaid
 gantt
@@ -190,3 +192,5 @@ kopia repository connect s3 \
                      --region ascascasc \
                      --access-key ... \
                      --secret-access-key ...
+
+# Restic
