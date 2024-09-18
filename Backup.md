@@ -183,6 +183,8 @@ scp -P 23 authorized_keys uXXXXXX@uXXXXXX.your-storagebox.de:/home/<path to suba
 
 # Kopia
 
+[Supported environment variables](https://github.com/search?q=repo%3Akopia%2Fkopia+Envar&type=code&p=1)
+
 Connect to repository
 
 kopia repository connect s3 \
