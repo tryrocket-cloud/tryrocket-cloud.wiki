@@ -183,7 +183,26 @@ scp -P 23 authorized_keys uXXXXXX@uXXXXXX.your-storagebox.de:/home/<path to suba
 
 # Kopia
 
+## Environment variarbles
+
 [Supported environment variables](https://github.com/search?q=repo%3Akopia%2Fkopia+Envar&type=code&p=1)
+
+### Kopia
+
+KOPIA_CONFIG_PATH
+KOPIA_PASSWORD
+
+
+### S3
+
+[Documentation](https://kopia.io/docs/repositories/#amazon-s3-and-s3-compatible-cloud-storage)
+
+- `AWS_ACCESS_KEY_ID`
+- `AWS_SECRET_ACCESS_KEY`
+- `AWS_SESSION_TOKEN`
+- `ROOT_CA_PEM_BASE64`
+
+
 
 Connect to repository
 
